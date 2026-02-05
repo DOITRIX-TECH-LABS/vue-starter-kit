@@ -29,7 +29,7 @@ export default defineConfig({
     }),
     Components({
       dts: true,
-      dirs: ["./src/components/**"],
+      dirs: ["./src/components/**", "./src/layouts/**"],
     }),
   ],
   resolve: {
