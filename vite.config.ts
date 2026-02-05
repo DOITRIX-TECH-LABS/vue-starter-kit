@@ -19,9 +19,17 @@ export default defineConfig({
     AutoImport({
       dts: true,
       viteOptimizeDeps: true,
+      dirs: [
+        "./src/lib/**",
+        "./src/components/**",
+        "./src/stores/**",
+        "./src/utils/**",
+        "./src/composables/**",
+      ],
     }),
     Components({
       dts: true,
+      dirs: ["./src/components/**"],
     }),
   ],
   resolve: {

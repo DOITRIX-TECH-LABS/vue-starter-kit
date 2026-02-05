@@ -6,5 +6,421 @@
 // biome-ignore lint: disable
 export {}
 declare global {
-
+  const Accordion: typeof import('./src/components/ui/accordion/index').Accordion
+  const AccordionContent: typeof import('./src/components/ui/accordion/index').AccordionContent
+  const AccordionItem: typeof import('./src/components/ui/accordion/index').AccordionItem
+  const AccordionTrigger: typeof import('./src/components/ui/accordion/index').AccordionTrigger
+  const Alert: typeof import('./src/components/ui/alert/index').Alert
+  const AlertDescription: typeof import('./src/components/ui/alert/index').AlertDescription
+  const AlertDialog: typeof import('./src/components/ui/alert-dialog/index').AlertDialog
+  const AlertDialogAction: typeof import('./src/components/ui/alert-dialog/index').AlertDialogAction
+  const AlertDialogCancel: typeof import('./src/components/ui/alert-dialog/index').AlertDialogCancel
+  const AlertDialogContent: typeof import('./src/components/ui/alert-dialog/index').AlertDialogContent
+  const AlertDialogDescription: typeof import('./src/components/ui/alert-dialog/index').AlertDialogDescription
+  const AlertDialogFooter: typeof import('./src/components/ui/alert-dialog/index').AlertDialogFooter
+  const AlertDialogHeader: typeof import('./src/components/ui/alert-dialog/index').AlertDialogHeader
+  const AlertDialogTitle: typeof import('./src/components/ui/alert-dialog/index').AlertDialogTitle
+  const AlertDialogTrigger: typeof import('./src/components/ui/alert-dialog/index').AlertDialogTrigger
+  const AlertTitle: typeof import('./src/components/ui/alert/index').AlertTitle
+  const AspectRatio: typeof import('./src/components/ui/aspect-ratio/index').AspectRatio
+  const Avatar: typeof import('./src/components/ui/avatar/index').Avatar
+  const AvatarFallback: typeof import('./src/components/ui/avatar/index').AvatarFallback
+  const AvatarImage: typeof import('./src/components/ui/avatar/index').AvatarImage
+  const Badge: typeof import('./src/components/ui/badge/index').Badge
+  const Breadcrumb: typeof import('./src/components/ui/breadcrumb/index').Breadcrumb
+  const BreadcrumbEllipsis: typeof import('./src/components/ui/breadcrumb/index').BreadcrumbEllipsis
+  const BreadcrumbItem: typeof import('./src/components/ui/breadcrumb/index').BreadcrumbItem
+  const BreadcrumbLink: typeof import('./src/components/ui/breadcrumb/index').BreadcrumbLink
+  const BreadcrumbList: typeof import('./src/components/ui/breadcrumb/index').BreadcrumbList
+  const BreadcrumbPage: typeof import('./src/components/ui/breadcrumb/index').BreadcrumbPage
+  const BreadcrumbSeparator: typeof import('./src/components/ui/breadcrumb/index').BreadcrumbSeparator
+  const Button: typeof import('./src/components/ui/button/index').Button
+  const ButtonGroup: typeof import('./src/components/ui/button-group/index').ButtonGroup
+  const ButtonGroupSeparator: typeof import('./src/components/ui/button-group/index').ButtonGroupSeparator
+  const ButtonGroupText: typeof import('./src/components/ui/button-group/index').ButtonGroupText
+  const Calendar: typeof import('./src/components/ui/calendar/index').Calendar
+  const CalendarCell: typeof import('./src/components/ui/calendar/index').CalendarCell
+  const CalendarCellTrigger: typeof import('./src/components/ui/calendar/index').CalendarCellTrigger
+  const CalendarGrid: typeof import('./src/components/ui/calendar/index').CalendarGrid
+  const CalendarGridBody: typeof import('./src/components/ui/calendar/index').CalendarGridBody
+  const CalendarGridHead: typeof import('./src/components/ui/calendar/index').CalendarGridHead
+  const CalendarGridRow: typeof import('./src/components/ui/calendar/index').CalendarGridRow
+  const CalendarHeadCell: typeof import('./src/components/ui/calendar/index').CalendarHeadCell
+  const CalendarHeader: typeof import('./src/components/ui/calendar/index').CalendarHeader
+  const CalendarHeading: typeof import('./src/components/ui/calendar/index').CalendarHeading
+  const CalendarNextButton: typeof import('./src/components/ui/calendar/index').CalendarNextButton
+  const CalendarPrevButton: typeof import('./src/components/ui/calendar/index').CalendarPrevButton
+  const Card: typeof import('./src/components/ui/card/index').Card
+  const CardAction: typeof import('./src/components/ui/card/index').CardAction
+  const CardContent: typeof import('./src/components/ui/card/index').CardContent
+  const CardDescription: typeof import('./src/components/ui/card/index').CardDescription
+  const CardFooter: typeof import('./src/components/ui/card/index').CardFooter
+  const CardHeader: typeof import('./src/components/ui/card/index').CardHeader
+  const CardTitle: typeof import('./src/components/ui/card/index').CardTitle
+  const Carousel: typeof import('./src/components/ui/carousel/index').Carousel
+  const CarouselContent: typeof import('./src/components/ui/carousel/index').CarouselContent
+  const CarouselItem: typeof import('./src/components/ui/carousel/index').CarouselItem
+  const CarouselNext: typeof import('./src/components/ui/carousel/index').CarouselNext
+  const CarouselPrevious: typeof import('./src/components/ui/carousel/index').CarouselPrevious
+  const ChartContainer: typeof import('./src/components/ui/chart/index').ChartContainer
+  const ChartCrosshair: typeof import('./src/components/ui/chart/index').ChartCrosshair
+  const ChartLegendContent: typeof import('./src/components/ui/chart/index').ChartLegendContent
+  const ChartTooltip: typeof import('./src/components/ui/chart/index').ChartTooltip
+  const ChartTooltipContent: typeof import('./src/components/ui/chart/index').ChartTooltipContent
+  const Checkbox: typeof import('./src/components/ui/checkbox/index').Checkbox
+  const Collapsible: typeof import('./src/components/ui/collapsible/index').Collapsible
+  const CollapsibleContent: typeof import('./src/components/ui/collapsible/index').CollapsibleContent
+  const CollapsibleTrigger: typeof import('./src/components/ui/collapsible/index').CollapsibleTrigger
+  const Combobox: typeof import('./src/components/ui/combobox/index').Combobox
+  const ComboboxAnchor: typeof import('./src/components/ui/combobox/index').ComboboxAnchor
+  const ComboboxCancel: typeof import('./src/components/ui/combobox/index').ComboboxCancel
+  const ComboboxEmpty: typeof import('./src/components/ui/combobox/index').ComboboxEmpty
+  const ComboboxGroup: typeof import('./src/components/ui/combobox/index').ComboboxGroup
+  const ComboboxInput: typeof import('./src/components/ui/combobox/index').ComboboxInput
+  const ComboboxItem: typeof import('./src/components/ui/combobox/index').ComboboxItem
+  const ComboboxItemIndicator: typeof import('./src/components/ui/combobox/index').ComboboxItemIndicator
+  const ComboboxList: typeof import('./src/components/ui/combobox/index').ComboboxList
+  const ComboboxSeparator: typeof import('./src/components/ui/combobox/index').ComboboxSeparator
+  const ComboboxTrigger: typeof import('./src/components/ui/combobox/index').ComboboxTrigger
+  const ComboboxViewport: typeof import('./src/components/ui/combobox/index').ComboboxViewport
+  const Command: typeof import('./src/components/ui/command/index').Command
+  const CommandDialog: typeof import('./src/components/ui/command/index').CommandDialog
+  const CommandEmpty: typeof import('./src/components/ui/command/index').CommandEmpty
+  const CommandGroup: typeof import('./src/components/ui/command/index').CommandGroup
+  const CommandInput: typeof import('./src/components/ui/command/index').CommandInput
+  const CommandItem: typeof import('./src/components/ui/command/index').CommandItem
+  const CommandList: typeof import('./src/components/ui/command/index').CommandList
+  const CommandSeparator: typeof import('./src/components/ui/command/index').CommandSeparator
+  const CommandShortcut: typeof import('./src/components/ui/command/index').CommandShortcut
+  const ContextMenu: typeof import('./src/components/ui/context-menu/index').ContextMenu
+  const ContextMenuCheckboxItem: typeof import('./src/components/ui/context-menu/index').ContextMenuCheckboxItem
+  const ContextMenuContent: typeof import('./src/components/ui/context-menu/index').ContextMenuContent
+  const ContextMenuGroup: typeof import('./src/components/ui/context-menu/index').ContextMenuGroup
+  const ContextMenuItem: typeof import('./src/components/ui/context-menu/index').ContextMenuItem
+  const ContextMenuLabel: typeof import('./src/components/ui/context-menu/index').ContextMenuLabel
+  const ContextMenuRadioGroup: typeof import('./src/components/ui/context-menu/index').ContextMenuRadioGroup
+  const ContextMenuRadioItem: typeof import('./src/components/ui/context-menu/index').ContextMenuRadioItem
+  const ContextMenuSeparator: typeof import('./src/components/ui/context-menu/index').ContextMenuSeparator
+  const ContextMenuShortcut: typeof import('./src/components/ui/context-menu/index').ContextMenuShortcut
+  const ContextMenuSub: typeof import('./src/components/ui/context-menu/index').ContextMenuSub
+  const ContextMenuSubContent: typeof import('./src/components/ui/context-menu/index').ContextMenuSubContent
+  const ContextMenuSubTrigger: typeof import('./src/components/ui/context-menu/index').ContextMenuSubTrigger
+  const ContextMenuTrigger: typeof import('./src/components/ui/context-menu/index').ContextMenuTrigger
+  const Dialog: typeof import('./src/components/ui/dialog/index').Dialog
+  const DialogClose: typeof import('./src/components/ui/dialog/index').DialogClose
+  const DialogContent: typeof import('./src/components/ui/dialog/index').DialogContent
+  const DialogDescription: typeof import('./src/components/ui/dialog/index').DialogDescription
+  const DialogFooter: typeof import('./src/components/ui/dialog/index').DialogFooter
+  const DialogHeader: typeof import('./src/components/ui/dialog/index').DialogHeader
+  const DialogOverlay: typeof import('./src/components/ui/dialog/index').DialogOverlay
+  const DialogScrollContent: typeof import('./src/components/ui/dialog/index').DialogScrollContent
+  const DialogTitle: typeof import('./src/components/ui/dialog/index').DialogTitle
+  const DialogTrigger: typeof import('./src/components/ui/dialog/index').DialogTrigger
+  const Drawer: typeof import('./src/components/ui/drawer/index').Drawer
+  const DrawerClose: typeof import('./src/components/ui/drawer/index').DrawerClose
+  const DrawerContent: typeof import('./src/components/ui/drawer/index').DrawerContent
+  const DrawerDescription: typeof import('./src/components/ui/drawer/index').DrawerDescription
+  const DrawerFooter: typeof import('./src/components/ui/drawer/index').DrawerFooter
+  const DrawerHeader: typeof import('./src/components/ui/drawer/index').DrawerHeader
+  const DrawerOverlay: typeof import('./src/components/ui/drawer/index').DrawerOverlay
+  const DrawerTitle: typeof import('./src/components/ui/drawer/index').DrawerTitle
+  const DrawerTrigger: typeof import('./src/components/ui/drawer/index').DrawerTrigger
+  const DropdownMenu: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenu
+  const DropdownMenuCheckboxItem: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuCheckboxItem
+  const DropdownMenuContent: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuContent
+  const DropdownMenuGroup: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuGroup
+  const DropdownMenuItem: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuItem
+  const DropdownMenuLabel: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuLabel
+  const DropdownMenuPortal: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuPortal
+  const DropdownMenuRadioGroup: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuRadioGroup
+  const DropdownMenuRadioItem: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuRadioItem
+  const DropdownMenuSeparator: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuSeparator
+  const DropdownMenuShortcut: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuShortcut
+  const DropdownMenuSub: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuSub
+  const DropdownMenuSubContent: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuSubContent
+  const DropdownMenuSubTrigger: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuSubTrigger
+  const DropdownMenuTrigger: typeof import('./src/components/ui/dropdown-menu/index').DropdownMenuTrigger
+  const Empty: typeof import('./src/components/ui/empty/index').Empty
+  const EmptyContent: typeof import('./src/components/ui/empty/index').EmptyContent
+  const EmptyDescription: typeof import('./src/components/ui/empty/index').EmptyDescription
+  const EmptyHeader: typeof import('./src/components/ui/empty/index').EmptyHeader
+  const EmptyMedia: typeof import('./src/components/ui/empty/index').EmptyMedia
+  const EmptyTitle: typeof import('./src/components/ui/empty/index').EmptyTitle
+  const FORM_ITEM_INJECTION_KEY: typeof import('./src/components/ui/form/injectionKeys').FORM_ITEM_INJECTION_KEY
+  const Field: typeof import('./src/components/ui/field/index').Field
+  const FieldContent: typeof import('./src/components/ui/field/index').FieldContent
+  const FieldDescription: typeof import('./src/components/ui/field/index').FieldDescription
+  const FieldError: typeof import('./src/components/ui/field/index').FieldError
+  const FieldGroup: typeof import('./src/components/ui/field/index').FieldGroup
+  const FieldLabel: typeof import('./src/components/ui/field/index').FieldLabel
+  const FieldLegend: typeof import('./src/components/ui/field/index').FieldLegend
+  const FieldSeparator: typeof import('./src/components/ui/field/index').FieldSeparator
+  const FieldSet: typeof import('./src/components/ui/field/index').FieldSet
+  const FieldTitle: typeof import('./src/components/ui/field/index').FieldTitle
+  const Form: typeof import('./src/components/ui/form/index').Form
+  const FormControl: typeof import('./src/components/ui/form/index').FormControl
+  const FormDescription: typeof import('./src/components/ui/form/index').FormDescription
+  const FormField: typeof import('./src/components/ui/form/index').FormField
+  const FormFieldArray: typeof import('./src/components/ui/form/index').FormFieldArray
+  const FormItem: typeof import('./src/components/ui/form/index').FormItem
+  const FormLabel: typeof import('./src/components/ui/form/index').FormLabel
+  const FormMessage: typeof import('./src/components/ui/form/index').FormMessage
+  const HoverCard: typeof import('./src/components/ui/hover-card/index').HoverCard
+  const HoverCardContent: typeof import('./src/components/ui/hover-card/index').HoverCardContent
+  const HoverCardTrigger: typeof import('./src/components/ui/hover-card/index').HoverCardTrigger
+  const Input: typeof import('./src/components/ui/input/index').Input
+  const InputGroup: typeof import('./src/components/ui/input-group/index').InputGroup
+  const InputGroupAddon: typeof import('./src/components/ui/input-group/index').InputGroupAddon
+  const InputGroupButton: typeof import('./src/components/ui/input-group/index').InputGroupButton
+  const InputGroupInput: typeof import('./src/components/ui/input-group/index').InputGroupInput
+  const InputGroupText: typeof import('./src/components/ui/input-group/index').InputGroupText
+  const InputGroupTextarea: typeof import('./src/components/ui/input-group/index').InputGroupTextarea
+  const InputOTP: typeof import('./src/components/ui/input-otp/index').InputOTP
+  const InputOTPGroup: typeof import('./src/components/ui/input-otp/index').InputOTPGroup
+  const InputOTPSeparator: typeof import('./src/components/ui/input-otp/index').InputOTPSeparator
+  const InputOTPSlot: typeof import('./src/components/ui/input-otp/index').InputOTPSlot
+  const Item: typeof import('./src/components/ui/item/index').Item
+  const ItemActions: typeof import('./src/components/ui/item/index').ItemActions
+  const ItemContent: typeof import('./src/components/ui/item/index').ItemContent
+  const ItemDescription: typeof import('./src/components/ui/item/index').ItemDescription
+  const ItemFooter: typeof import('./src/components/ui/item/index').ItemFooter
+  const ItemGroup: typeof import('./src/components/ui/item/index').ItemGroup
+  const ItemHeader: typeof import('./src/components/ui/item/index').ItemHeader
+  const ItemMedia: typeof import('./src/components/ui/item/index').ItemMedia
+  const ItemSeparator: typeof import('./src/components/ui/item/index').ItemSeparator
+  const ItemTitle: typeof import('./src/components/ui/item/index').ItemTitle
+  const Kbd: typeof import('./src/components/ui/kbd/index').Kbd
+  const KbdGroup: typeof import('./src/components/ui/kbd/index').KbdGroup
+  const Label: typeof import('./src/components/ui/label/index').Label
+  const Menubar: typeof import('./src/components/ui/menubar/index').Menubar
+  const MenubarCheckboxItem: typeof import('./src/components/ui/menubar/index').MenubarCheckboxItem
+  const MenubarContent: typeof import('./src/components/ui/menubar/index').MenubarContent
+  const MenubarGroup: typeof import('./src/components/ui/menubar/index').MenubarGroup
+  const MenubarItem: typeof import('./src/components/ui/menubar/index').MenubarItem
+  const MenubarLabel: typeof import('./src/components/ui/menubar/index').MenubarLabel
+  const MenubarMenu: typeof import('./src/components/ui/menubar/index').MenubarMenu
+  const MenubarRadioGroup: typeof import('./src/components/ui/menubar/index').MenubarRadioGroup
+  const MenubarRadioItem: typeof import('./src/components/ui/menubar/index').MenubarRadioItem
+  const MenubarSeparator: typeof import('./src/components/ui/menubar/index').MenubarSeparator
+  const MenubarShortcut: typeof import('./src/components/ui/menubar/index').MenubarShortcut
+  const MenubarSub: typeof import('./src/components/ui/menubar/index').MenubarSub
+  const MenubarSubContent: typeof import('./src/components/ui/menubar/index').MenubarSubContent
+  const MenubarSubTrigger: typeof import('./src/components/ui/menubar/index').MenubarSubTrigger
+  const MenubarTrigger: typeof import('./src/components/ui/menubar/index').MenubarTrigger
+  const NativeSelect: typeof import('./src/components/ui/native-select/index').NativeSelect
+  const NativeSelectOptGroup: typeof import('./src/components/ui/native-select/index').NativeSelectOptGroup
+  const NativeSelectOption: typeof import('./src/components/ui/native-select/index').NativeSelectOption
+  const NavigationMenu: typeof import('./src/components/ui/navigation-menu/index').NavigationMenu
+  const NavigationMenuContent: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuContent
+  const NavigationMenuIndicator: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuIndicator
+  const NavigationMenuItem: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuItem
+  const NavigationMenuLink: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuLink
+  const NavigationMenuList: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuList
+  const NavigationMenuTrigger: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuTrigger
+  const NavigationMenuViewport: typeof import('./src/components/ui/navigation-menu/index').NavigationMenuViewport
+  const NumberField: typeof import('./src/components/ui/number-field/index').NumberField
+  const NumberFieldContent: typeof import('./src/components/ui/number-field/index').NumberFieldContent
+  const NumberFieldDecrement: typeof import('./src/components/ui/number-field/index').NumberFieldDecrement
+  const NumberFieldIncrement: typeof import('./src/components/ui/number-field/index').NumberFieldIncrement
+  const NumberFieldInput: typeof import('./src/components/ui/number-field/index').NumberFieldInput
+  const Pagination: typeof import('./src/components/ui/pagination/index').Pagination
+  const PaginationContent: typeof import('./src/components/ui/pagination/index').PaginationContent
+  const PaginationEllipsis: typeof import('./src/components/ui/pagination/index').PaginationEllipsis
+  const PaginationFirst: typeof import('./src/components/ui/pagination/index').PaginationFirst
+  const PaginationItem: typeof import('./src/components/ui/pagination/index').PaginationItem
+  const PaginationLast: typeof import('./src/components/ui/pagination/index').PaginationLast
+  const PaginationNext: typeof import('./src/components/ui/pagination/index').PaginationNext
+  const PaginationPrevious: typeof import('./src/components/ui/pagination/index').PaginationPrevious
+  const PinInput: typeof import('./src/components/ui/pin-input/index').PinInput
+  const PinInputGroup: typeof import('./src/components/ui/pin-input/index').PinInputGroup
+  const PinInputSeparator: typeof import('./src/components/ui/pin-input/index').PinInputSeparator
+  const PinInputSlot: typeof import('./src/components/ui/pin-input/index').PinInputSlot
+  const Popover: typeof import('./src/components/ui/popover/index').Popover
+  const PopoverAnchor: typeof import('./src/components/ui/popover/index').PopoverAnchor
+  const PopoverContent: typeof import('./src/components/ui/popover/index').PopoverContent
+  const PopoverTrigger: typeof import('./src/components/ui/popover/index').PopoverTrigger
+  const Progress: typeof import('./src/components/ui/progress/index').Progress
+  const RadioGroup: typeof import('./src/components/ui/radio-group/index').RadioGroup
+  const RadioGroupItem: typeof import('./src/components/ui/radio-group/index').RadioGroupItem
+  const RangeCalendar: typeof import('./src/components/ui/range-calendar/index').RangeCalendar
+  const RangeCalendarCell: typeof import('./src/components/ui/range-calendar/index').RangeCalendarCell
+  const RangeCalendarCellTrigger: typeof import('./src/components/ui/range-calendar/index').RangeCalendarCellTrigger
+  const RangeCalendarGrid: typeof import('./src/components/ui/range-calendar/index').RangeCalendarGrid
+  const RangeCalendarGridBody: typeof import('./src/components/ui/range-calendar/index').RangeCalendarGridBody
+  const RangeCalendarGridHead: typeof import('./src/components/ui/range-calendar/index').RangeCalendarGridHead
+  const RangeCalendarGridRow: typeof import('./src/components/ui/range-calendar/index').RangeCalendarGridRow
+  const RangeCalendarHeadCell: typeof import('./src/components/ui/range-calendar/index').RangeCalendarHeadCell
+  const RangeCalendarHeader: typeof import('./src/components/ui/range-calendar/index').RangeCalendarHeader
+  const RangeCalendarHeading: typeof import('./src/components/ui/range-calendar/index').RangeCalendarHeading
+  const RangeCalendarNextButton: typeof import('./src/components/ui/range-calendar/index').RangeCalendarNextButton
+  const RangeCalendarPrevButton: typeof import('./src/components/ui/range-calendar/index').RangeCalendarPrevButton
+  const ResizableHandle: typeof import('./src/components/ui/resizable/index').ResizableHandle
+  const ResizablePanel: typeof import('./src/components/ui/resizable/index').ResizablePanel
+  const ResizablePanelGroup: typeof import('./src/components/ui/resizable/index').ResizablePanelGroup
+  const SIDEBAR_COOKIE_MAX_AGE: typeof import('./src/components/ui/sidebar/utils').SIDEBAR_COOKIE_MAX_AGE
+  const SIDEBAR_COOKIE_NAME: typeof import('./src/components/ui/sidebar/utils').SIDEBAR_COOKIE_NAME
+  const SIDEBAR_KEYBOARD_SHORTCUT: typeof import('./src/components/ui/sidebar/utils').SIDEBAR_KEYBOARD_SHORTCUT
+  const SIDEBAR_WIDTH: typeof import('./src/components/ui/sidebar/utils').SIDEBAR_WIDTH
+  const SIDEBAR_WIDTH_ICON: typeof import('./src/components/ui/sidebar/utils').SIDEBAR_WIDTH_ICON
+  const SIDEBAR_WIDTH_MOBILE: typeof import('./src/components/ui/sidebar/utils').SIDEBAR_WIDTH_MOBILE
+  const ScrollArea: typeof import('./src/components/ui/scroll-area/index').ScrollArea
+  const ScrollBar: typeof import('./src/components/ui/scroll-area/index').ScrollBar
+  const Select: typeof import('./src/components/ui/select/index').Select
+  const SelectContent: typeof import('./src/components/ui/select/index').SelectContent
+  const SelectGroup: typeof import('./src/components/ui/select/index').SelectGroup
+  const SelectItem: typeof import('./src/components/ui/select/index').SelectItem
+  const SelectItemText: typeof import('./src/components/ui/select/index').SelectItemText
+  const SelectLabel: typeof import('./src/components/ui/select/index').SelectLabel
+  const SelectScrollDownButton: typeof import('./src/components/ui/select/index').SelectScrollDownButton
+  const SelectScrollUpButton: typeof import('./src/components/ui/select/index').SelectScrollUpButton
+  const SelectSeparator: typeof import('./src/components/ui/select/index').SelectSeparator
+  const SelectTrigger: typeof import('./src/components/ui/select/index').SelectTrigger
+  const SelectValue: typeof import('./src/components/ui/select/index').SelectValue
+  const Separator: typeof import('./src/components/ui/separator/index').Separator
+  const Sheet: typeof import('./src/components/ui/sheet/index').Sheet
+  const SheetClose: typeof import('./src/components/ui/sheet/index').SheetClose
+  const SheetContent: typeof import('./src/components/ui/sheet/index').SheetContent
+  const SheetDescription: typeof import('./src/components/ui/sheet/index').SheetDescription
+  const SheetFooter: typeof import('./src/components/ui/sheet/index').SheetFooter
+  const SheetHeader: typeof import('./src/components/ui/sheet/index').SheetHeader
+  const SheetTitle: typeof import('./src/components/ui/sheet/index').SheetTitle
+  const SheetTrigger: typeof import('./src/components/ui/sheet/index').SheetTrigger
+  const Sidebar: typeof import('./src/components/ui/sidebar/index').Sidebar
+  const SidebarContent: typeof import('./src/components/ui/sidebar/index').SidebarContent
+  const SidebarFooter: typeof import('./src/components/ui/sidebar/index').SidebarFooter
+  const SidebarGroup: typeof import('./src/components/ui/sidebar/index').SidebarGroup
+  const SidebarGroupAction: typeof import('./src/components/ui/sidebar/index').SidebarGroupAction
+  const SidebarGroupContent: typeof import('./src/components/ui/sidebar/index').SidebarGroupContent
+  const SidebarGroupLabel: typeof import('./src/components/ui/sidebar/index').SidebarGroupLabel
+  const SidebarHeader: typeof import('./src/components/ui/sidebar/index').SidebarHeader
+  const SidebarInput: typeof import('./src/components/ui/sidebar/index').SidebarInput
+  const SidebarInset: typeof import('./src/components/ui/sidebar/index').SidebarInset
+  const SidebarMenu: typeof import('./src/components/ui/sidebar/index').SidebarMenu
+  const SidebarMenuAction: typeof import('./src/components/ui/sidebar/index').SidebarMenuAction
+  const SidebarMenuBadge: typeof import('./src/components/ui/sidebar/index').SidebarMenuBadge
+  const SidebarMenuButton: typeof import('./src/components/ui/sidebar/index').SidebarMenuButton
+  const SidebarMenuItem: typeof import('./src/components/ui/sidebar/index').SidebarMenuItem
+  const SidebarMenuSkeleton: typeof import('./src/components/ui/sidebar/index').SidebarMenuSkeleton
+  const SidebarMenuSub: typeof import('./src/components/ui/sidebar/index').SidebarMenuSub
+  const SidebarMenuSubButton: typeof import('./src/components/ui/sidebar/index').SidebarMenuSubButton
+  const SidebarMenuSubItem: typeof import('./src/components/ui/sidebar/index').SidebarMenuSubItem
+  const SidebarProvider: typeof import('./src/components/ui/sidebar/index').SidebarProvider
+  const SidebarRail: typeof import('./src/components/ui/sidebar/index').SidebarRail
+  const SidebarSeparator: typeof import('./src/components/ui/sidebar/index').SidebarSeparator
+  const SidebarTrigger: typeof import('./src/components/ui/sidebar/index').SidebarTrigger
+  const Skeleton: typeof import('./src/components/ui/skeleton/index').Skeleton
+  const Slider: typeof import('./src/components/ui/slider/index').Slider
+  const Spinner: typeof import('./src/components/ui/spinner/index').Spinner
+  const Stepper: typeof import('./src/components/ui/stepper/index').Stepper
+  const StepperDescription: typeof import('./src/components/ui/stepper/index').StepperDescription
+  const StepperIndicator: typeof import('./src/components/ui/stepper/index').StepperIndicator
+  const StepperItem: typeof import('./src/components/ui/stepper/index').StepperItem
+  const StepperSeparator: typeof import('./src/components/ui/stepper/index').StepperSeparator
+  const StepperTitle: typeof import('./src/components/ui/stepper/index').StepperTitle
+  const StepperTrigger: typeof import('./src/components/ui/stepper/index').StepperTrigger
+  const Switch: typeof import('./src/components/ui/switch/index').Switch
+  const THEMES: typeof import('./src/components/ui/chart/index').THEMES
+  const Table: typeof import('./src/components/ui/table/index').Table
+  const TableBody: typeof import('./src/components/ui/table/index').TableBody
+  const TableCaption: typeof import('./src/components/ui/table/index').TableCaption
+  const TableCell: typeof import('./src/components/ui/table/index').TableCell
+  const TableEmpty: typeof import('./src/components/ui/table/index').TableEmpty
+  const TableFooter: typeof import('./src/components/ui/table/index').TableFooter
+  const TableHead: typeof import('./src/components/ui/table/index').TableHead
+  const TableHeader: typeof import('./src/components/ui/table/index').TableHeader
+  const TableRow: typeof import('./src/components/ui/table/index').TableRow
+  const Tabs: typeof import('./src/components/ui/tabs/index').Tabs
+  const TabsContent: typeof import('./src/components/ui/tabs/index').TabsContent
+  const TabsList: typeof import('./src/components/ui/tabs/index').TabsList
+  const TabsTrigger: typeof import('./src/components/ui/tabs/index').TabsTrigger
+  const TagsInput: typeof import('./src/components/ui/tags-input/index').TagsInput
+  const TagsInputInput: typeof import('./src/components/ui/tags-input/index').TagsInputInput
+  const TagsInputItem: typeof import('./src/components/ui/tags-input/index').TagsInputItem
+  const TagsInputItemDelete: typeof import('./src/components/ui/tags-input/index').TagsInputItemDelete
+  const TagsInputItemText: typeof import('./src/components/ui/tags-input/index').TagsInputItemText
+  const Textarea: typeof import('./src/components/ui/textarea/index').Textarea
+  const Toaster: typeof import('./src/components/ui/sonner/index').Toaster
+  const Toggle: typeof import('./src/components/ui/toggle/index').Toggle
+  const ToggleGroup: typeof import('./src/components/ui/toggle-group/index').ToggleGroup
+  const ToggleGroupItem: typeof import('./src/components/ui/toggle-group/index').ToggleGroupItem
+  const Tooltip: typeof import('./src/components/ui/tooltip/index').Tooltip
+  const TooltipContent: typeof import('./src/components/ui/tooltip/index').TooltipContent
+  const TooltipProvider: typeof import('./src/components/ui/tooltip/index').TooltipProvider
+  const TooltipTrigger: typeof import('./src/components/ui/tooltip/index').TooltipTrigger
+  const alertVariants: typeof import('./src/components/ui/alert/index').alertVariants
+  const badgeVariants: typeof import('./src/components/ui/badge/index').badgeVariants
+  const buttonGroupVariants: typeof import('./src/components/ui/button-group/index').buttonGroupVariants
+  const buttonVariants: typeof import('./src/components/ui/button/index').buttonVariants
+  const cn: typeof import('./src/lib/utils').cn
+  const componentToString: typeof import('./src/components/ui/chart/utils').componentToString
+  const emptyMediaVariants: typeof import('./src/components/ui/empty/index').emptyMediaVariants
+  const fieldVariants: typeof import('./src/components/ui/field/index').fieldVariants
+  const inputGroupAddonVariants: typeof import('./src/components/ui/input-group/index').inputGroupAddonVariants
+  const inputGroupButtonVariants: typeof import('./src/components/ui/input-group/index').inputGroupButtonVariants
+  const itemMediaVariants: typeof import('./src/components/ui/item/index').itemMediaVariants
+  const itemVariants: typeof import('./src/components/ui/item/index').itemVariants
+  const navigationMenuTriggerStyle: typeof import('./src/components/ui/navigation-menu/index').navigationMenuTriggerStyle
+  const provideChartContext: typeof import('./src/components/ui/chart/index').provideChartContext
+  const provideCommandContext: typeof import('./src/components/ui/command/index').provideCommandContext
+  const provideCommandGroupContext: typeof import('./src/components/ui/command/index').provideCommandGroupContext
+  const provideSidebarContext: typeof import('./src/components/ui/sidebar/utils').provideSidebarContext
+  const sidebarMenuButtonVariants: typeof import('./src/components/ui/sidebar/index').sidebarMenuButtonVariants
+  const toggleVariants: typeof import('./src/components/ui/toggle/index').toggleVariants
+  const useCarousel: typeof import('./src/components/ui/carousel/useCarousel').useCarousel
+  const useChart: typeof import('./src/components/ui/chart/index').useChart
+  const useCommand: typeof import('./src/components/ui/command/index').useCommand
+  const useCommandGroup: typeof import('./src/components/ui/command/index').useCommandGroup
+  const useCounterStore: typeof import('./src/stores/counter').useCounterStore
+  const useFormField: typeof import('./src/components/ui/form/useFormField').useFormField
+  const useProvideCarousel: typeof import('./src/components/ui/carousel/useCarousel').useProvideCarousel
+  const useSidebar: typeof import('./src/components/ui/sidebar/utils').useSidebar
+  const valueUpdater: typeof import('./src/components/ui/table/utils').valueUpdater
+}
+// for type re-export
+declare global {
+  // @ts-ignore
+  export type { AlertVariants } from './src/components/ui/alert/index'
+  import('./src/components/ui/alert/index')
+  // @ts-ignore
+  export type { BadgeVariants } from './src/components/ui/badge/index'
+  import('./src/components/ui/badge/index')
+  // @ts-ignore
+  export type { ButtonGroupVariants } from './src/components/ui/button-group/index'
+  import('./src/components/ui/button-group/index')
+  // @ts-ignore
+  export type { ButtonVariants } from './src/components/ui/button/index'
+  import('./src/components/ui/button/index')
+  // @ts-ignore
+  export type { LayoutTypes } from './src/components/ui/calendar/index'
+  import('./src/components/ui/calendar/index')
+  // @ts-ignore
+  export type { CarouselApi } from './src/components/ui/carousel/index'
+  import('./src/components/ui/carousel/index')
+  // @ts-ignore
+  export type { UnwrapRefCarouselApi, CarouselProps, CarouselEmits, WithClassAsProps } from './src/components/ui/carousel/interface'
+  import('./src/components/ui/carousel/interface')
+  // @ts-ignore
+  export type { ChartConfig } from './src/components/ui/chart/index'
+  import('./src/components/ui/chart/index')
+  // @ts-ignore
+  export type { EmptyMediaVariants } from './src/components/ui/empty/index'
+  import('./src/components/ui/empty/index')
+  // @ts-ignore
+  export type { FieldVariants } from './src/components/ui/field/index'
+  import('./src/components/ui/field/index')
+  // @ts-ignore
+  export type { InputGroupVariants, InputGroupButtonVariants, InputGroupButtonProps } from './src/components/ui/input-group/index'
+  import('./src/components/ui/input-group/index')
+  // @ts-ignore
+  export type { ItemVariants, ItemMediaVariants } from './src/components/ui/item/index'
+  import('./src/components/ui/item/index')
+  // @ts-ignore
+  export type { SidebarMenuButtonProps } from './src/components/ui/sidebar/SidebarMenuButtonChild.vue'
+  import('./src/components/ui/sidebar/SidebarMenuButtonChild.vue')
+  // @ts-ignore
+  export type { SidebarProps, SidebarMenuButtonVariants } from './src/components/ui/sidebar/index'
+  import('./src/components/ui/sidebar/index')
+  // @ts-ignore
+  export type { ToggleVariants } from './src/components/ui/toggle/index'
+  import('./src/components/ui/toggle/index')
 }
