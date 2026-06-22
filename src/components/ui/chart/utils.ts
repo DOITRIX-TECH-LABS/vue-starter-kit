@@ -7,14 +7,17 @@ import { h, render } from "vue"
 const cache = new Map<string, string>()
 
 // Convert object to a consistent string key
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 function serializeKey(key: Record<string, any>): string {
   return JSON.stringify(key, Object.keys(key).sort())
 }
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 interface Constructor<P = any> {
   __isFragment?: never
   __isTeleport?: never
   __isSuspense?: never
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   new (...args: any[]): {
     $props: P
   }
@@ -28,6 +31,7 @@ export function componentToString<P>(config: ChartConfig, component: Constructor
   const id = useId()
 
   // https://unovis.dev/docs/auxiliary/Crosshair#component-props
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   return (_data: any, x: number | Date) => {
     const data = "data" in _data ? _data.data : _data
     const serializedKey = `${id}-${serializeKey(data)}`
