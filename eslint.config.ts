@@ -23,4 +23,12 @@ export default defineConfigWithVueTs(
   ...pluginOxlint.buildFromOxlintConfigFile('.oxlintrc.json'),
 
   skipFormatting,
+
+  {
+    name: 'app/single-word-components',
+    files: ['src/components/ui/**/*.vue', 'src/pages/index.vue'],
+    rules: {
+      'vue/multi-word-component-names': 'off',
+    },
+  },
 )
